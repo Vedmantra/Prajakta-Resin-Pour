@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Prajkta Resin World — hand-poured resin keepsakes and Resin Art Masterclasses, online and at our studio in Pirangut, Pune." />
+    <meta name="theme-color" content="#FFE3F1" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/products.css" />
+    <title>Products — Prajkta Resin World</title>
+  </head>
+  <body data-page="products">
+    <div class="page" style="background: #FFFFFF">
+      <div data-header data-bg="#F4F1FF"></div>
+
+      <section id="top" style="background: #F4F1FF">
+        <div class="wrap products-hero">
+          <div style="flex: 1 1 420px">
+            <p class="eyebrow">// FRESH OUT OF THE MOULD</p>
+            <h1 class="display" style="margin: 0; font-size: clamp(48px, 6vw, 88px); line-height: 0.94">
+              Pieces from the studio.
+            </h1>
+          </div>
+          <div style="flex: 0 1 300px" id="hero-art"></div>
+        </div>
+      </section>
+
+      <section style="background: #FFFFFF; color: #17123A">
+        <div data-drip="products:0" data-color="#F4F1FF"></div>
+        <div class="wrap" style="padding-top: 10px; padding-bottom: 100px">
+          <div class="filter-bar">
+            <div class="filter-chips" role="group" aria-label="Filter by category" id="filter-chips"></div>
+            <span class="mono" style="color: #4A4570" id="piece-count"></span>
+          </div>
+          <div id="shop" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section style="background: #C8F560; color: #17123A">
+        <div data-drip="products:1" data-color="#FFFFFF"></div>
+        <div class="wrap" style="padding-top: 30px; padding-bottom: 90px">
+          <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+            <div style="flex: 1 1 520px; min-width: 0">
+              <p class="eyebrow" style="color: #5536E0">// MADE TO ORDER</p>
+              <h2 class="h-section" style="margin: 0 0 16px; font-size: clamp(42px, 5.2vw, 76px)">Have a memory to keep?</h2>
+              <p style="margin: 0 0 26px; font-size: 19px; color: #2E3A12; max-width: 560px">
+                Wedding varmala, name plates, birthday keepsakes, gifts with a date sealed inside. Tell us the story and
+                we’ll pour it.
+              </p>
+              <div class="btn-row">
+                <a id="custom-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-dark">WhatsApp us</a>
+                <a href="tel:+917387017361" class="btn btn-outline">Call 7387017361</a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; display: flex; justify-content: center">
+              <div style="width: min(300px, 100%)" id="cta-mould"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="background: #F4F1FF; color: #17123A">
+        <div data-drip="products:2" data-color="#C8F560"></div>
+        <div class="wrap learn" style="padding-top: 30px; padding-bottom: 100px">
+          <div class="learn__intro">
+            <p class="eyebrow">// RESIN ART MASTERCLASS</p>
+            <h2 class="h-section" style="margin-bottom: 18px">Want to make your own?</h2>
+            <p class="learn__lede">
+              Learn everything we use to make these pieces, from your first measured pour to running your own resin
+              business. 18 modules, basic to advanced, taught by Prajkta.
+            </p>
+            <div class="learn__pills">
+              <span>Certificate</span>
+              <span>30 days support</span>
+              <span>Vendor contacts</span>
+              <span>Pricing &amp; business guidance</span>
+            </div>
+            <a href="courses.html" class="btn btn-pink">Join the masterclass →</a>
+          </div>
+          <!-- Offline and online course cards are rendered by js/products.js -->
+          <div class="learn__cards" id="learn-cards"></div>
+        </div>
+      </section>
+
+      <div data-footer data-footer-drip="products:3" data-edge="#F4F1FF"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>
